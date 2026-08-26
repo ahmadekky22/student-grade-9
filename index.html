@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="بوابة عربية سريعة للاستعلام عن نتائج الطلبة باستخدام الرقم الجامعي."
+    />
+    <meta name="theme-color" content="#234f7f" />
+    <title>بوابة نتائج الطلبة | جامعة الأزهر - غزة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="./public/al-azhar-university-logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="./app/globals.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="siteShell">
+      <header class="topbar">
+        <div class="topbarInner">
+          <a class="brand" href="#main-content" aria-label="جامعة الأزهر - غزة، بوابة نتائج الطلبة">
+            <span class="brandLogo">
+              <img
+                src="./public/al-azhar-university-logo.jpg"
+                alt="شعار جامعة الأزهر - غزة"
+              />
+            </span>
+            <span class="brandCopy">
+              <strong>جامعة الأزهر - غزة</strong>
+              <small>AL-AZHAR UNIVERSITY - GAZA</small>
+            </span>
+          </a>
+
+          <span class="portalTag">
+            <span class="statusDot" aria-hidden="true"></span>
+            بوابة نتائج الطلبة
+          </span>
+        </div>
+      </header>
+
+      <div class="flagLine" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="workspace" id="main-content">
+        <section class="lookupPanel" aria-labelledby="lookup-title">
+          <div class="panelHeading">
+            <img
+              class="panelLogo"
+              src="./public/al-azhar-university-logo.jpg"
+              alt=""
+              aria-hidden="true"
+            />
+            <div>
+              <span class="eyebrow">الخدمات الإلكترونية</span>
+              <h1 id="lookup-title">بوابة نتائج الطلبة</h1>
+              <p>أدخل رقمك الجامعي للاطلاع على نتيجتك الأكاديمية.</p>
+            </div>
+          </div>
+
+          <form class="lookupForm" id="lookup-form" novalidate>
+            <label for="university-number">الرقم الجامعي</label>
+            <div class="inputWrap">
+              <input
+                id="university-number"
+                name="university-number"
+                type="text"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="أدخل الرقم الجامعي"
+                aria-describedby="number-help"
+              />
+              <span class="inputBadge" aria-hidden="true">#</span>
+            </div>
+            <div class="formMeta">
+              <small id="number-help">يمكنك كتابة الرقم بالأرقام العربية أو الإنجليزية.</small>
+            </div>
+            <button class="submitButton" type="submit">
+              عرض النتيجة
+              <span class="btnArrow" aria-hidden="true">←</span>
+            </button>
+            <p class="databaseNote">
+              <span aria-hidden="true">✓</span>
+              يتم البحث مباشرة في قاعدة النتائج الرسمية.
+            </p>
+          </form>
+
+          <div
+            class="resultRegion"
+            id="result-region"
+            aria-live="polite"
+            aria-atomic="true"
+          ></div>
+        </section>
+
+      </section>
+
+      <footer class="footer">
+        <p>© 2026 جامعة الأزهر - غزة</p>
+        <p>دائرة القبول والتسجيل</p>
+      </footer>
+    </main>
+  </body>
+</html>

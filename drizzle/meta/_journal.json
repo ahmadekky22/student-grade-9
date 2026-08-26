@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1787500941999,
+      "tag": "0000_curved_valeria_richards",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1787503778054,
+      "tag": "0001_volatile_black_cat",
+      "breakpoints": true
+    }
+  ]
+}
